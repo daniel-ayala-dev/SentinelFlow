@@ -1,0 +1,12 @@
+**
+!backend/
+!backend/*.py
+!requirements.txt
+!frontend/
+!frontend/index.html
+!frontend/*.json
+!frontend/vite.config.ts
+!frontend/public/
+!frontend/public/*
+!frontend/src/
+!frontend/src/*

@@ -1,0 +1,26 @@
+.venv/
+__pycache__/
+*.pyc
+*.db*
+*.log
+.env
+.pytest_cache/
+.ruff_cache/
+.preview-running
+.local-agent.lock
+.local-agent.stop
+.local-agent.sampled
+.behavior-key
+Access Keys/
+.telegram*.dpapi
+.telegram-pair.lock
+.notifier.lock
+.notifier.stop
+node_modules/
+dist/
+.coverage
+*.tsbuildinfo
+target/
+desktop/src-tauri/gen/
+desktop/release/
+.desktop-*.json
