@@ -1,0 +1,13 @@
+# Use the built app with private, in-memory storage and no published test ports.
+services:
+  api:
+    image: sentinelflow-api:latest
+    ports: !reset []
+  postgres:
+    volumes: !override
+      - type: tmpfs
+        target: /var/lib/postgresql/data
+  queue:
+    volumes: !override
+      - type: tmpfs
+        target: /data
