@@ -1,0 +1,22 @@
+[package]
+name = "sentinelflow-desktop"
+version = "1.0.0"
+edition = "2021"
+description = "SentinelFlow desktop and monitoring controls"
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = ["tray-icon", "image-png"] }
+tauri-plugin-single-instance = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+winreg = "0.55"
+
+[profile.release]
+opt-level = 1
+debug = false
+strip = true
+incremental = true
+codegen-units = 64
