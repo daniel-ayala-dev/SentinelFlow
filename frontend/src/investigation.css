@@ -1,0 +1,98 @@
+.investigation .decoyPath,
+.investigation .imageFacts {
+  background: #172433;
+  border-radius: 8px;
+  padding: 12px;
+  margin: 12px 0;
+  line-height: 1.55;
+}
+.investigation .decoyPath strong,
+.investigation .imageFacts strong {
+  color: var(--strong);
+}
+.investigation .imageFacts > span {
+  display: block;
+  font-size: 12px;
+}
+.investigation .lastAccess {
+  font-size: 12px;
+  line-height: 1.5;
+}
+.investigation .textBtn {
+  margin: 10px 0;
+}
+.investigation .reviewTitle {
+  border-top: 1px solid var(--border);
+  margin: 6px 0;
+  padding-top: 14px;
+}
+.investigation details {
+  margin-bottom: 0;
+}
+.investigation input {
+  margin: 10px 0 4px;
+  width: 100%;
+  font-size: 12px;
+}
+.investigation .reviewRow {
+  display: flex;
+  align-items: center;
+  text-align: left;
+  justify-content: space-between;
+  width: 100%;
+  border-bottom: 1px solid var(--border);
+  padding: 9px 0;
+  font-size: 12px;
+}
+.investigation .reviewRow:hover,
+.investigation summary:hover {
+  color: var(--mint);
+}
+.investigation .reviewRow span {
+  min-width: 0;
+}
+.investigation .reviewRow svg {
+  flex-shrink: 0;
+}
+.investigation .caseNumbers {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  margin: 10px 0;
+  color: var(--sub);
+  font-size: 10px;
+  gap: 6px;
+}
+.investigation .caseNumbers b {
+  display: block;
+  color: var(--strong);
+  font-size: 13px;
+}
+.investigation .caseTrail {
+  margin: 14px 0 0 4px;
+  border-left: 1px solid #315661;
+}
+.investigation .caseTrail > div {
+  position: relative;
+  padding: 0 0 14px 14px;
+  font-size: 12px;
+  line-height: 1.5;
+}
+.investigation .caseTrail > div:before {
+  content: '';
+  position: absolute;
+  left: -4px;
+  top: 5px;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--mint);
+}
+.investigation .caseTrail small {
+  margin-bottom: 3px;
+}
+.investigation code {
+  user-select: all;
+}
+.investigation .imageFacts details {
+  margin: 0 0 10px;
+}

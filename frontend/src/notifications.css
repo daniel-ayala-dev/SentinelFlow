@@ -1,0 +1,52 @@
+.deliveries .deliveryRow {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  flex-wrap: wrap;
+  border-top: 1px solid var(--border);
+  padding: 16px 0;
+}
+.deliveryInfo {
+  flex: 1;
+  min-width: min(230px, 100%);
+}
+.deliveryInfo small {
+  color: var(--sub);
+  display: block;
+  margin-top: 5px;
+  line-height: 1.45;
+}
+.deliveryInfo .row {
+  flex-wrap: wrap;
+}
+.deliveryInfo .row span {
+  font-size: 11px;
+  color: var(--gold);
+  background: #f6ce6014;
+  border-radius: 6px;
+  padding: 3px 7px;
+}
+.deliveryInfo .row span.available {
+  color: var(--mint);
+  background: #50ebcd15;
+}
+.deliveryBadge {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  background: #172433;
+  border-radius: 10px;
+  color: var(--mint);
+}
+.deliveries .secondary {
+  padding: 8px 12px;
+  font-size: 12px;
+}
+.deliveries .secondary:disabled {
+  opacity: 0.55;
+}
+.deliveries p {
+  font-size: 13px;
+  line-height: 1.55;
+}

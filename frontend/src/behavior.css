@@ -1,0 +1,104 @@
+.behaviorPanel {
+  padding: 16px;
+  margin: 16px 0;
+  border: 1px solid #2a3a49;
+  border-radius: 12px;
+  background: #101923;
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+.behaviorPanel > .spread:first-child {
+  font-size: 14px;
+  color: var(--strong);
+}
+.behaviorPanel .row svg,
+.behaviorPanel .good {
+  color: var(--mint);
+}
+.behaviorPanel .spread > span {
+  color: var(--gold);
+  font-size: 12px;
+}
+.behaviorPanel .spread > span.good {
+  color: var(--mint);
+}
+.behaviorTotals {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  margin: 14px 0;
+  padding: 12px 0;
+  background: #172433;
+  border-radius: 8px;
+}
+.behaviorTotals button {
+  display: block;
+  font-size: 11px;
+  color: var(--sub);
+  padding: 0 4px;
+  text-align: center;
+  line-height: 1.4;
+}
+.behaviorTotals button + button {
+  border-left: 1px solid #2c394d;
+}
+.behaviorTotals b {
+  display: block;
+  color: var(--strong);
+  font-size: 19px;
+  font-weight: 600;
+}
+.behaviorTotals button:hover b {
+  color: var(--mint);
+}
+.behaviorPanel h4 {
+  margin: 0;
+  color: var(--sub);
+}
+.behaviorPanel .textBtn,
+.behaviorPanel small,
+.drawer .behaviorPanel p {
+  font-size: 12px;
+}
+.behaviorItem {
+  display: grid;
+  grid-template-columns: 62px 1fr;
+  gap: 9px;
+  padding: 9px 0;
+  border-bottom: 1px solid var(--border);
+  line-height: 1.5;
+}
+.behaviorPanel time {
+  font-size: 11.5px;
+  color: var(--sub);
+  font-variant-numeric: tabular-nums;
+}
+.behaviorPanel small {
+  display: block;
+  color: var(--sub);
+}
+.behaviorPanel .behaviorWarn,
+.behaviorPanel .behaviorCase {
+  color: var(--gold);
+}
+.behaviorPanel .behaviorCase {
+  display: flex;
+  align-items: center;
+  font-size: 12px;
+  gap: 6px;
+  padding-bottom: 12px;
+  text-align: left;
+}
+.behaviorPanel details {
+  font-size: 12px;
+  line-height: 1.5;
+  margin: 14px 0;
+}
+.behaviorPanel summary {
+  cursor: pointer;
+  color: var(--text);
+  font-weight: 500;
+}
+.behaviorPanel .scriptPlan {
+  padding: 9px 0;
+  border-bottom: 1px solid var(--border);
+}
