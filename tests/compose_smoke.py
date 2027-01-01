@@ -14,15 +14,20 @@ def load(path, **kwargs):
         return json.load(response)
 
 
-def check():
+def wait_for_api():
     for _ in range(60):
         try:
             if load("/api/health")["ok"]:
-                break
-        except URLError:
-            time.sleep(1)
-    else:
-        raise RuntimeError("API startup timed out")
+                return
+        except (URLError, ConnectionError, TimeoutError):
+            # Docker can accept and reset connections before the API starts.
+            pass
+        time.sleep(1)
+    raise RuntimeError("API startup timed out")
+
+
+def check():
+    wait_for_api()
     with urlopen(BASE, timeout=5) as page:
         assert b"SentinelFlow" in page.read()
     result = load(
