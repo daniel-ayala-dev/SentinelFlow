@@ -2,11 +2,11 @@
 
 **Security monitoring and incident investigation for a private Windows lab**
 
-[Daniel Ayala](https://github.com/daniel1998ayala) · [Interactive lab demo](https://daniel1998ayala.github.io/SentinelFlow/) · [Watch the 30-second walkthrough](https://daniel1998ayala.github.io/SentinelFlow/SentinelFlow.mp4) · [Automated checks](https://github.com/daniel1998ayala/SentinelFlow/actions/workflows/checks.yml)
+[Daniel Ayala](https://github.com/daniel-ayala-dev) · [Interactive lab demo](https://daniel-ayala-dev.github.io/SentinelFlow/) · [Watch the 30-second walkthrough](https://daniel-ayala-dev.github.io/SentinelFlow/SentinelFlow.mp4) · [Automated checks](https://github.com/daniel-ayala-dev/SentinelFlow/actions/workflows/checks.yml)
 
 SentinelFlow helps an analyst decide which signals belong to the same incident, which system to inspect first and what evidence is still missing. It combines Windows event collection, infrastructure monitoring and incident triage in a React dashboard and a Tauri desktop application.
 
-**Try it in a browser.** Open the [three-case demo](https://daniel1998ayala.github.io/SentinelFlow/) and switch between failed sign-ins, a database outage and routine activity. Each case pairs a recorded lab result with an investigation step and a limit of the evidence. The [standalone HTML file](docs/index.html) also works offline. It has no connection to a monitored computer.
+**Try it in a browser.** Open the [three-case demo](https://daniel-ayala-dev.github.io/SentinelFlow/) and switch between failed sign-ins, a database outage and routine activity. Each case pairs a recorded lab result with an investigation step and a limit of the evidence. The [standalone HTML file](docs/index.html) also works offline. It has no connection to a monitored computer.
 
 ## What the detector found
 
